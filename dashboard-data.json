@@ -1,0 +1,1059 @@
+{
+  "meta": {
+    "source": "Brazilian E-Commerce Public Dataset by Olist",
+    "source_file": "Kaggle: olistbr/brazilian-ecommerce",
+    "date_start": "2016-09-04",
+    "date_end": "2018-10-17",
+    "eligibility": "Excludes canceled and unavailable orders",
+    "currency": "BRL"
+  },
+  "kpis": {
+    "merchandise_revenue": 13494400.74,
+    "freight_value": 2241126.29,
+    "total_orders": 98199,
+    "unique_customers": 94983,
+    "average_order_value": 137.42,
+    "units_sold": 112101,
+    "repeat_customers": 2887,
+    "repeat_purchase_rate": 3.04,
+    "payment_value": 15739137.01,
+    "average_delivery_days": 12.6,
+    "on_time_rate": 91.89
+  },
+  "monthly_sales": [
+    {
+      "month": "2016-09",
+      "revenue": 207.86,
+      "orders": 2,
+      "units": 5
+    },
+    {
+      "month": "2016-10",
+      "revenue": 44507.3,
+      "orders": 290,
+      "units": 342
+    },
+    {
+      "month": "2016-12",
+      "revenue": 10.9,
+      "orders": 1,
+      "units": 1
+    },
+    {
+      "month": "2017-01",
+      "revenue": 120098.27,
+      "orders": 787,
+      "units": 953
+    },
+    {
+      "month": "2017-02",
+      "revenue": 244959.35,
+      "orders": 1718,
+      "units": 1936
+    },
+    {
+      "month": "2017-03",
+      "revenue": 368341.32,
+      "orders": 2617,
+      "units": 2975
+    },
+    {
+      "month": "2017-04",
+      "revenue": 353842.98,
+      "orders": 2377,
+      "units": 2660
+    },
+    {
+      "month": "2017-05",
+      "revenue": 503159.19,
+      "orders": 3640,
+      "units": 4106
+    },
+    {
+      "month": "2017-06",
+      "revenue": 429916.61,
+      "orders": 3205,
+      "units": 3571
+    },
+    {
+      "month": "2017-07",
+      "revenue": 492287.3,
+      "orders": 3946,
+      "units": 4493
+    },
+    {
+      "month": "2017-08",
+      "revenue": 568245.79,
+      "orders": 4272,
+      "units": 4882
+    },
+    {
+      "month": "2017-09",
+      "revenue": 621415.91,
+      "orders": 4227,
+      "units": 4815
+    },
+    {
+      "month": "2017-10",
+      "revenue": 660179.62,
+      "orders": 4547,
+      "units": 5300
+    },
+    {
+      "month": "2017-11",
+      "revenue": 1003862.14,
+      "orders": 7421,
+      "units": 8626
+    },
+    {
+      "month": "2017-12",
+      "revenue": 742183.79,
+      "orders": 5618,
+      "units": 6300
+    },
+    {
+      "month": "2018-01",
+      "revenue": 945456.29,
+      "orders": 7187,
+      "units": 8173
+    },
+    {
+      "month": "2018-02",
+      "revenue": 837895.43,
+      "orders": 6624,
+      "units": 7597
+    },
+    {
+      "month": "2018-03",
+      "revenue": 981051.06,
+      "orders": 7168,
+      "units": 8195
+    },
+    {
+      "month": "2018-04",
+      "revenue": 993592.98,
+      "orders": 6919,
+      "units": 7957
+    },
+    {
+      "month": "2018-05",
+      "revenue": 992871.75,
+      "orders": 6833,
+      "units": 7898
+    },
+    {
+      "month": "2018-06",
+      "revenue": 863265.53,
+      "orders": 6145,
+      "units": 7060
+    },
+    {
+      "month": "2018-07",
+      "revenue": 878044.27,
+      "orders": 6233,
+      "units": 7039
+    },
+    {
+      "month": "2018-08",
+      "revenue": 848860.1,
+      "orders": 6421,
+      "units": 7216
+    },
+    {
+      "month": "2018-09",
+      "revenue": 145.0,
+      "orders": 1,
+      "units": 1
+    }
+  ],
+  "categories": [
+    {
+      "category": "health_beauty",
+      "revenue": 1255695.13,
+      "units": 9634
+    },
+    {
+      "category": "watches_gifts",
+      "revenue": 1198185.21,
+      "units": 5970
+    },
+    {
+      "category": "bed_bath_table",
+      "revenue": 1035964.06,
+      "units": 11097
+    },
+    {
+      "category": "sports_leisure",
+      "revenue": 979740.92,
+      "units": 8590
+    },
+    {
+      "category": "computers_accessories",
+      "revenue": 904322.02,
+      "units": 7781
+    },
+    {
+      "category": "furniture_decor",
+      "revenue": 727465.05,
+      "units": 8298
+    },
+    {
+      "category": "housewares",
+      "revenue": 626825.8,
+      "units": 6915
+    },
+    {
+      "category": "cool_stuff",
+      "revenue": 620770.49,
+      "units": 3779
+    },
+    {
+      "category": "auto",
+      "revenue": 586585.73,
+      "units": 4204
+    },
+    {
+      "category": "garden_tools",
+      "revenue": 481009.94,
+      "units": 4328
+    },
+    {
+      "category": "toys",
+      "revenue": 479808.54,
+      "units": 4083
+    },
+    {
+      "category": "baby",
+      "revenue": 410312.2,
+      "units": 3043
+    },
+    {
+      "category": "perfumery",
+      "revenue": 396599.31,
+      "units": 3402
+    },
+    {
+      "category": "telephony",
+      "revenue": 322342.64,
+      "units": 4527
+    },
+    {
+      "category": "office_furniture",
+      "revenue": 273580.7,
+      "units": 1690
+    },
+    {
+      "category": "stationery",
+      "revenue": 229593.84,
+      "units": 2505
+    },
+    {
+      "category": "computers",
+      "revenue": 222963.13,
+      "units": 203
+    },
+    {
+      "category": "pet_shop",
+      "revenue": 213766.63,
+      "units": 1942
+    },
+    {
+      "category": "small_appliances",
+      "revenue": 187907.26,
+      "units": 671
+    },
+    {
+      "category": "musical_instruments",
+      "revenue": 187788.44,
+      "units": 669
+    },
+    {
+      "category": "Unknown",
+      "revenue": 178572.55,
+      "units": 1589
+    },
+    {
+      "category": "electronics",
+      "revenue": 157079.54,
+      "units": 2755
+    },
+    {
+      "category": "consoles_games",
+      "revenue": 154927.27,
+      "units": 1127
+    },
+    {
+      "category": "fashion_bags_accessories",
+      "revenue": 151622.75,
+      "units": 2025
+    },
+    {
+      "category": "construction_tools_construction",
+      "revenue": 144550.19,
+      "units": 927
+    },
+    {
+      "category": "luggage_accessories",
+      "revenue": 140111.38,
+      "units": 1088
+    },
+    {
+      "category": "home_appliances_2",
+      "revenue": 110649.74,
+      "units": 235
+    },
+    {
+      "category": "home_construction",
+      "revenue": 83010.12,
+      "units": 603
+    },
+    {
+      "category": "home_appliances",
+      "revenue": 80001.24,
+      "units": 769
+    },
+    {
+      "category": "agro_industry_and_commerce",
+      "revenue": 72530.47,
+      "units": 212
+    },
+    {
+      "category": "furniture_living_room",
+      "revenue": 68638.56,
+      "units": 501
+    },
+    {
+      "category": "home_confort",
+      "revenue": 58572.04,
+      "units": 434
+    },
+    {
+      "category": "fixed_telephony",
+      "revenue": 57824.21,
+      "units": 261
+    },
+    {
+      "category": "air_conditioning",
+      "revenue": 54723.16,
+      "units": 295
+    },
+    {
+      "category": "audio",
+      "revenue": 50668.6,
+      "units": 363
+    },
+    {
+      "category": "small_appliances_home_oven_and_coffee",
+      "revenue": 47445.71,
+      "units": 76
+    },
+    {
+      "category": "kitchen_dining_laundry_garden_furniture",
+      "revenue": 46070.37,
+      "units": 279
+    },
+    {
+      "category": "books_general_interest",
+      "revenue": 45622.29,
+      "units": 546
+    },
+    {
+      "category": "construction_tools_lights",
+      "revenue": 40002.0,
+      "units": 302
+    },
+    {
+      "category": "industry_commerce_and_business",
+      "revenue": 39669.61,
+      "units": 268
+    },
+    {
+      "category": "construction_tools_safety",
+      "revenue": 39589.02,
+      "units": 189
+    },
+    {
+      "category": "food",
+      "revenue": 29243.51,
+      "units": 509
+    },
+    {
+      "category": "market_place",
+      "revenue": 28288.47,
+      "units": 310
+    },
+    {
+      "category": "costruction_tools_garden",
+      "revenue": 25552.18,
+      "units": 234
+    },
+    {
+      "category": "art",
+      "revenue": 24167.64,
+      "units": 208
+    },
+    {
+      "category": "fashion_shoes",
+      "revenue": 23352.88,
+      "units": 260
+    },
+    {
+      "category": "drinks",
+      "revenue": 22378.71,
+      "units": 378
+    },
+    {
+      "category": "signaling_and_security",
+      "revenue": 21509.23,
+      "units": 199
+    },
+    {
+      "category": "furniture_bedroom",
+      "revenue": 20028.78,
+      "units": 109
+    },
+    {
+      "category": "books_technical",
+      "revenue": 19096.06,
+      "units": 267
+    },
+    {
+      "category": "costruction_tools_tools",
+      "revenue": 15903.95,
+      "units": 103
+    },
+    {
+      "category": "food_drink",
+      "revenue": 15119.48,
+      "units": 276
+    },
+    {
+      "category": "fashion_male_clothing",
+      "revenue": 10748.82,
+      "units": 131
+    },
+    {
+      "category": "fashion_underwear_beach",
+      "revenue": 9541.55,
+      "units": 131
+    },
+    {
+      "category": "christmas_supplies",
+      "revenue": 8787.83,
+      "units": 152
+    },
+    {
+      "category": "tablets_printing_image",
+      "revenue": 7528.41,
+      "units": 83
+    },
+    {
+      "category": "cine_photo",
+      "revenue": 6933.46,
+      "units": 72
+    },
+    {
+      "category": "music",
+      "revenue": 6034.35,
+      "units": 38
+    },
+    {
+      "category": "books_imported",
+      "revenue": 4639.85,
+      "units": 60
+    },
+    {
+      "category": "dvds_blu_ray",
+      "revenue": 4559.49,
+      "units": 62
+    },
+    {
+      "category": "party_supplies",
+      "revenue": 4485.18,
+      "units": 43
+    },
+    {
+      "category": "furniture_mattress_and_upholstery",
+      "revenue": 4368.08,
+      "units": 38
+    },
+    {
+      "category": "portateis_cozinha_e_preparadores_de_alimentos",
+      "revenue": 3933.63,
+      "units": 14
+    },
+    {
+      "category": "fashio_female_clothing",
+      "revenue": 2803.64,
+      "units": 48
+    },
+    {
+      "category": "fashion_sport",
+      "revenue": 2119.51,
+      "units": 30
+    },
+    {
+      "category": "la_cuisine",
+      "revenue": 2054.99,
+      "units": 14
+    },
+    {
+      "category": "arts_and_craftmanship",
+      "revenue": 1814.01,
+      "units": 24
+    },
+    {
+      "category": "diapers_and_hygiene",
+      "revenue": 1538.79,
+      "units": 38
+    },
+    {
+      "category": "pc_gamer",
+      "revenue": 1306.95,
+      "units": 8
+    },
+    {
+      "category": "flowers",
+      "revenue": 1110.04,
+      "units": 33
+    },
+    {
+      "category": "home_comfort_2",
+      "revenue": 760.27,
+      "units": 30
+    },
+    {
+      "category": "cds_dvds_musicals",
+      "revenue": 730.0,
+      "units": 14
+    },
+    {
+      "category": "fashion_childrens_clothes",
+      "revenue": 569.85,
+      "units": 8
+    },
+    {
+      "category": "security_and_services",
+      "revenue": 283.29,
+      "units": 2
+    }
+  ],
+  "states": [
+    {
+      "state": "SP",
+      "revenue": 5163867.22,
+      "orders": 41125,
+      "customers": 39747
+    },
+    {
+      "state": "RJ",
+      "revenue": 1811623.42,
+      "orders": 12697,
+      "customers": 12241
+    },
+    {
+      "state": "MG",
+      "revenue": 1573508.2,
+      "orders": 11496,
+      "customers": 11134
+    },
+    {
+      "state": "RS",
+      "revenue": 742559.78,
+      "orders": 5415,
+      "customers": 5233
+    },
+    {
+      "state": "PR",
+      "revenue": 676883.06,
+      "orders": 4982,
+      "customers": 4824
+    },
+    {
+      "state": "SC",
+      "revenue": 518578.28,
+      "orders": 3599,
+      "customers": 3501
+    },
+    {
+      "state": "BA",
+      "revenue": 507108.83,
+      "orders": 3344,
+      "customers": 3244
+    },
+    {
+      "state": "DF",
+      "revenue": 300886.45,
+      "orders": 2120,
+      "customers": 2057
+    },
+    {
+      "state": "GO",
+      "revenue": 287870.46,
+      "orders": 1998,
+      "customers": 1934
+    },
+    {
+      "state": "ES",
+      "revenue": 273532.13,
+      "orders": 2018,
+      "customers": 1950
+    },
+    {
+      "state": "PE",
+      "revenue": 261739.94,
+      "orders": 1643,
+      "customers": 1600
+    },
+    {
+      "state": "CE",
+      "revenue": 226264.06,
+      "orders": 1323,
+      "customers": 1301
+    },
+    {
+      "state": "PA",
+      "revenue": 178821.12,
+      "orders": 969,
+      "customers": 944
+    },
+    {
+      "state": "MT",
+      "revenue": 156313.53,
+      "orders": 902,
+      "customers": 872
+    },
+    {
+      "state": "MA",
+      "revenue": 119291.62,
+      "orders": 736,
+      "customers": 715
+    },
+    {
+      "state": "MS",
+      "revenue": 116754.65,
+      "orders": 708,
+      "customers": 687
+    },
+    {
+      "state": "PB",
+      "revenue": 114874.1,
+      "orders": 531,
+      "customers": 516
+    },
+    {
+      "state": "PI",
+      "revenue": 86660.09,
+      "orders": 490,
+      "customers": 478
+    },
+    {
+      "state": "RN",
+      "revenue": 83034.98,
+      "orders": 482,
+      "customers": 471
+    },
+    {
+      "state": "AL",
+      "revenue": 80314.81,
+      "orders": 411,
+      "customers": 399
+    },
+    {
+      "state": "SE",
+      "revenue": 58920.85,
+      "orders": 345,
+      "customers": 338
+    },
+    {
+      "state": "TO",
+      "revenue": 49407.99,
+      "orders": 278,
+      "customers": 271
+    },
+    {
+      "state": "RO",
+      "revenue": 46031.64,
+      "orders": 246,
+      "customers": 234
+    },
+    {
+      "state": "AM",
+      "revenue": 22356.84,
+      "orders": 147,
+      "customers": 142
+    },
+    {
+      "state": "AC",
+      "revenue": 15982.95,
+      "orders": 81,
+      "customers": 77
+    },
+    {
+      "state": "AP",
+      "revenue": 13474.3,
+      "orders": 68,
+      "customers": 67
+    },
+    {
+      "state": "RR",
+      "revenue": 7739.44,
+      "orders": 45,
+      "customers": 44
+    }
+  ],
+  "cities": [
+    {
+      "city": "sao paulo",
+      "revenue": 1897019.8,
+      "orders": 15291,
+      "customers": 14761
+    },
+    {
+      "city": "rio de janeiro",
+      "revenue": 986528.05,
+      "orders": 6800,
+      "customers": 6545
+    },
+    {
+      "city": "belo horizonte",
+      "revenue": 350760.93,
+      "orders": 2737,
+      "customers": 2641
+    },
+    {
+      "city": "brasilia",
+      "revenue": 300202.76,
+      "orders": 2111,
+      "customers": 2051
+    },
+    {
+      "city": "curitiba",
+      "revenue": 208008.66,
+      "orders": 1502,
+      "customers": 1447
+    },
+    {
+      "city": "campinas",
+      "revenue": 186925.85,
+      "orders": 1422,
+      "customers": 1379
+    },
+    {
+      "city": "porto alegre",
+      "revenue": 186788.31,
+      "orders": 1369,
+      "customers": 1317
+    },
+    {
+      "city": "salvador",
+      "revenue": 180735.72,
+      "orders": 1234,
+      "customers": 1199
+    },
+    {
+      "city": "guarulhos",
+      "revenue": 142578.38,
+      "orders": 1167,
+      "customers": 1133
+    },
+    {
+      "city": "niteroi",
+      "revenue": 117487.43,
+      "orders": 842,
+      "customers": 804
+    },
+    {
+      "city": "sao bernardo do campo",
+      "revenue": 103930.01,
+      "orders": 921,
+      "customers": 891
+    },
+    {
+      "city": "goiania",
+      "revenue": 99490.47,
+      "orders": 681,
+      "customers": 661
+    },
+    {
+      "city": "santos",
+      "revenue": 98777.09,
+      "orders": 706,
+      "customers": 686
+    },
+    {
+      "city": "fortaleza",
+      "revenue": 97277.31,
+      "orders": 647,
+      "customers": 637
+    },
+    {
+      "city": "santo andre",
+      "revenue": 91417.07,
+      "orders": 787,
+      "customers": 760
+    }
+  ],
+  "products": [
+    {
+      "product_id": "bb50f2e236e5eea0100680137654686c",
+      "category": "health_beauty",
+      "revenue": 63885.0,
+      "units": 195
+    },
+    {
+      "product_id": "6cdd53843498f92890544667809f1595",
+      "category": "health_beauty",
+      "revenue": 54730.2,
+      "units": 156
+    },
+    {
+      "product_id": "d6160fb7873f184099d9bc95e30376af",
+      "category": "computers",
+      "revenue": 48899.34,
+      "units": 35
+    },
+    {
+      "product_id": "d1c427060a0f73f6b889a5c7c61f2ac4",
+      "category": "computers_accessories",
+      "revenue": 46916.51,
+      "units": 341
+    },
+    {
+      "product_id": "99a4788cb24856965c36a24e339b6058",
+      "category": "bed_bath_table",
+      "revenue": 42938.66,
+      "units": 487
+    },
+    {
+      "product_id": "3dd2a17168ec895c781a9191c1e95ad7",
+      "category": "computers_accessories",
+      "revenue": 41082.6,
+      "units": 274
+    },
+    {
+      "product_id": "25c38557cf793876c5abdd5931f922db",
+      "category": "baby",
+      "revenue": 38907.32,
+      "units": 38
+    },
+    {
+      "product_id": "5f504b3a1c75b73d6151be81eb05bdc9",
+      "category": "cool_stuff",
+      "revenue": 37733.9,
+      "units": 63
+    },
+    {
+      "product_id": "53b36df67ebb7c41585e8d54d6772e08",
+      "category": "watches_gifts",
+      "revenue": 37683.42,
+      "units": 323
+    },
+    {
+      "product_id": "aca2eb7d00ea1a7b8ebd4e68314663af",
+      "category": "furniture_decor",
+      "revenue": 37608.9,
+      "units": 527
+    }
+  ],
+  "sellers": [
+    {
+      "seller_id": "4869f7a5dfa277a7dca6462dcf3b52b2",
+      "state": "SP",
+      "revenue": 229237.63,
+      "freight": 20155.81,
+      "units": 1155,
+      "orders": 1131
+    },
+    {
+      "seller_id": "53243585a1d6dc2643021fd1853d8905",
+      "state": "BA",
+      "revenue": 222776.05,
+      "freight": 13080.63,
+      "units": 410,
+      "orders": 358
+    },
+    {
+      "seller_id": "4a3ca9315b744ce9f8e9374361493884",
+      "state": "SP",
+      "revenue": 200326.12,
+      "freight": 35033.18,
+      "units": 1985,
+      "orders": 1804
+    },
+    {
+      "seller_id": "fa1c13f2614d7b5c4749cbc52fecda94",
+      "state": "SP",
+      "revenue": 192842.13,
+      "freight": 10019.54,
+      "units": 585,
+      "orders": 584
+    },
+    {
+      "seller_id": "7c67e1448b00f6e969d365cea6b010ab",
+      "state": "SP",
+      "revenue": 187923.89,
+      "freight": 51612.55,
+      "units": 1364,
+      "orders": 982
+    },
+    {
+      "seller_id": "7e93a43ef30c4f03f38b393420bc753a",
+      "state": "SP",
+      "revenue": 172583.88,
+      "freight": 6254.54,
+      "units": 336,
+      "orders": 332
+    },
+    {
+      "seller_id": "da8622b14eb17ae2831f4ac5b9dab84a",
+      "state": "SP",
+      "revenue": 160236.57,
+      "freight": 24955.75,
+      "units": 1551,
+      "orders": 1314
+    },
+    {
+      "seller_id": "7a67c85e85bb2ce8582c35f2203ad736",
+      "state": "SP",
+      "revenue": 141715.54,
+      "freight": 20891.7,
+      "units": 1170,
+      "orders": 1159
+    },
+    {
+      "seller_id": "1025f0e2d44d7041d6cf58b6550e0bfa",
+      "state": "SP",
+      "revenue": 138968.55,
+      "freight": 33892.14,
+      "units": 1428,
+      "orders": 915
+    },
+    {
+      "seller_id": "955fee9216a65b617aa5c0531780ce60",
+      "state": "SP",
+      "revenue": 135159.7,
+      "freight": 25423.2,
+      "units": 1498,
+      "orders": 1286
+    },
+    {
+      "seller_id": "46dc3b2cc0980fb8ec44634e21d2718e",
+      "state": "RJ",
+      "revenue": 127161.22,
+      "freight": 11758.56,
+      "units": 539,
+      "orders": 518
+    },
+    {
+      "seller_id": "6560211a19b47992c3666cc44a7e94c0",
+      "state": "SP",
+      "revenue": 122776.83,
+      "freight": 27745.19,
+      "units": 2025,
+      "orders": 1847
+    },
+    {
+      "seller_id": "620c87c171fb2a6dd6e8bb4dec959fc6",
+      "state": "RJ",
+      "revenue": 113659.4,
+      "freight": 14015.38,
+      "units": 789,
+      "orders": 732
+    },
+    {
+      "seller_id": "7d13fca15225358621be4086e1eb0964",
+      "state": "SP",
+      "revenue": 113628.97,
+      "freight": 8632.05,
+      "units": 578,
+      "orders": 565
+    },
+    {
+      "seller_id": "5dceca129747e92ff8ef7a997dc4f8ca",
+      "state": "SP",
+      "revenue": 112085.63,
+      "freight": 13652.05,
+      "units": 345,
+      "orders": 324
+    }
+  ],
+  "payments": [
+    {
+      "method": "credit_card",
+      "value": 12350042.56,
+      "transactions": 75905
+    },
+    {
+      "method": "boleto",
+      "value": 2826802.3,
+      "transactions": 19539
+    },
+    {
+      "method": "voucher",
+      "value": 349874.4,
+      "transactions": 5613
+    },
+    {
+      "method": "debit_card",
+      "value": 212417.75,
+      "transactions": 1516
+    }
+  ],
+  "order_statuses": [
+    {
+      "status": "delivered",
+      "orders": 96478
+    },
+    {
+      "status": "shipped",
+      "orders": 1107
+    },
+    {
+      "status": "canceled",
+      "orders": 625
+    },
+    {
+      "status": "unavailable",
+      "orders": 609
+    },
+    {
+      "status": "invoiced",
+      "orders": 314
+    },
+    {
+      "status": "processing",
+      "orders": 301
+    },
+    {
+      "status": "created",
+      "orders": 5
+    },
+    {
+      "status": "approved",
+      "orders": 2
+    }
+  ],
+  "review_scores": [
+    {
+      "score": 1,
+      "reviews": 10539
+    },
+    {
+      "score": 2,
+      "reviews": 3064
+    },
+    {
+      "score": 3,
+      "reviews": 8096
+    },
+    {
+      "score": 4,
+      "reviews": 19096
+    },
+    {
+      "score": 5,
+      "reviews": 57223
+    }
+  ]
+}
