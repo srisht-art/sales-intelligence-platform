@@ -342,3 +342,18 @@ Planned work, not yet implemented:
 ## Author and Contact
 
 Author name and contact details were not present in the inspected project files. Add verified information here when ready; no contact information has been inferred.
+
+---
+
+## Streamlit Dashboard Edition (Separate Implementation)
+
+This repository now includes **two separate dashboard implementations** powered by the same validated Olist analytical output (`dashboard-data.json`):
+
+1. **Original Static Dashboard**: `index.html`, `styles.css`, `app.js`
+   - Run locally by opening `index.html` or serving the folder with any static HTTP server.
+2. **Streamlit Sales Intelligence Platform**: `streamlit_app.py` (`streamlit_pages/`, `streamlit_components/`, `streamlit_services/`)
+   - Run locally:
+     ```powershell
+     python -m streamlit run streamlit_app.py
+     ```
+   - Deployment guide: [docs/streamlit_deployment.md](docs/streamlit_deployment.md)
